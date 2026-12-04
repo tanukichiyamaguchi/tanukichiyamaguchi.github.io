@@ -154,13 +154,6 @@ a {
   box-shadow: 0 1px 2px rgba(25, 21, 18, .04), 0 8px 24px rgba(143, 111, 46, .08);
 }
 
-.choice--men {
-  background: var(--night);
-  border: 1px solid var(--night);
-  color: var(--on-night);
-  box-shadow: 0 8px 24px rgba(17, 17, 16, .18);
-}
-
 .choice__who {
   display: block;
   font-family: var(--f-serif);
@@ -174,10 +167,6 @@ a {
   color: var(--rose);
 }
 
-.choice--men .choice__who {
-  color: var(--brass);
-}
-
 .choice__menu {
   display: block;
   margin-top: 6px;
@@ -187,10 +176,6 @@ a {
 
 .choice--women .choice__menu {
   color: var(--mute);
-}
-
-.choice--men .choice__menu {
-  color: var(--on-night-mute);
 }
 
 .choice__go {
@@ -205,10 +190,6 @@ a {
 
 .choice--women .choice__go {
   color: var(--ink);
-}
-
-.choice--men .choice__go {
-  color: var(--on-night);
 }
 
 .choice__arrow {
@@ -323,8 +304,9 @@ a {
   }
 
   .choose__list {
-    grid-template-columns: 1fr 1fr;
-    gap: 18px;
+    max-width: 640px;
+    margin-right: auto;
+    margin-left: auto;
   }
 
   .choice {
