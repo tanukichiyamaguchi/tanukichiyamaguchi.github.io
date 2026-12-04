@@ -7,7 +7,7 @@
   <title>ページが見つかりません｜ケイトステージラッシュ蒲田西口店</title>
   <meta name="robots" content="noindex">
 
-  <!-- Google tag (gtag.js)：/Brand/・/KATE-HP/ と同じ GA4 と Google 広告のタグ。
+  <!-- Google tag (gtag.js)：/Brand/ と同じ GA4 と Google 広告のタグ。
        開けなかった URL は page_view の page_location で分かる -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-29VF3FWBLH"></script>
   <script>
@@ -18,7 +18,7 @@
     gtag('config', 'G-29VF3FWBLH');
     gtag('config', 'AW-18561212683');
 
-    /* どちらのページを選んだかを GA4 にだけ送る（Google 広告には送らない） */
+    /* /Brand/ に進んだことを GA4 にだけ送る（Google 広告には送らない） */
     document.addEventListener('click', function (event) {
       var link = event.target && event.target.closest ? event.target.closest('a[data-choice]') : null;
       if (!link) { return; }
@@ -58,17 +58,12 @@
 
     <main>
       <section class="choose" aria-labelledby="choose-title">
-        <h2 id="choose-title" class="choose__title"><span class="nw">ご覧になりたいページを</span><span class="nw">選んでください</span></h2>
+        <h2 id="choose-title" class="choose__title">メニューと料金はこちら</h2>
         <div class="choose__list">
           <a class="choice choice--women" href="/Brand/" data-choice="women">
             <span class="choice__who">女性のお客様</span>
             <span class="choice__menu"><span class="nw">まつ毛パーマ・</span><span class="nw">パリジェンヌラッシュリフト・</span><span class="nw">眉毛WAX・</span><span class="nw">眉毛パーマ</span></span>
             <span class="choice__go">メニューと料金を見る<span class="choice__arrow" aria-hidden="true">→</span></span>
-          </a>
-          <a class="choice choice--men" href="/KATE-HP/" data-choice="men">
-            <span class="choice__who"><span class="nw">男性のお客様</span><span class="nw">（メンズ）</span></span>
-            <span class="choice__menu"><span class="nw">メンズ眉毛WAX・</span><span class="nw">眉毛パーマ・</span><span class="nw">まつ毛パーマ</span></span>
-            <span class="choice__go">メンズのメニューと料金を見る<span class="choice__arrow" aria-hidden="true">→</span></span>
           </a>
         </div>
       </section>
